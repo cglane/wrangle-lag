@@ -1,0 +1,9 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^data-raw$
+^output$
+^run\.R$
+^README\.Rmd$
+^\.github$
+^CLAUDE\.md$
+^LICENSE\.md$

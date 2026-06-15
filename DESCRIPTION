@@ -1,0 +1,17 @@
+Package: wranglelag
+Title: Data Wrangling Helpers
+Version: 0.0.0.9000
+Authors@R:
+    person("Charles", "Lane", , "charles@casestatus.com", role = c("aut", "cre"))
+Description: A small R package scaffold for data wrangling utilities,
+    structured as a proper package with tests, documentation, and a
+    reproducible build.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    ggplot2
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
